@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In — OWNCERT</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/login.css">
+    <link rel="stylesheet" type="text/css" href="css/auth.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="auth-body">
+
+    <div class="auth-wrapper">
+
+        <!-- Brand Panel -->
+        <div class="auth-brand">
+            <div class="seal-glow"></div>
+            <a href="index.html#home"><div class="logo-container">
+            <img style="height: 66px; width:100px;" src="img/logo.png">
+        </div></a>
+
+
+            <div class="auth-brand-copy">
+                <h2>Welcome back to your <span class="highlight-gold">vault of proof.</span></h2>
+                <p>Sign in to access your certified assets, verification history, and blockchain-backed records.</p>
+            </div>
+
+            <div class="seal-stage">
+                <div class="seal-card">
+                    <div class="seal-card-top">
+                        <span class="seal-card-label">CERTIFICATE&nbsp;NO. 08841</span>
+                        <div class="seal-ring"><i class="fa-solid fa-shield-halved"></i></div>
+                    </div>
+                    <div class="seal-card-hash">0x8f3a...c92e1d4b7a</div>
+                    <div class="seal-card-title">Original Manuscript — Registered</div>
+                    <div class="seal-card-meta">
+                        <span class="seal-card-verified"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                        <span>Block #481,203</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Panel -->
+        <div class="auth-form-panel">
+            <div class="auth-card">
+                <span class="auth-card-eyebrow">SECURE ACCESS</span>
+                <h2>Log In</h2>
+                <p class="auth-sub">New to OWNCERT? <a href="register.html">Create an account</a></p>
+
+                <form id="loginForm" novalidate>
+                    <div class="form-group">
+                        <label class="form-label" for="loginEmail">Email address</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-envelope field-icon"></i>
+                            <input type="email" id="loginEmail" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <p class="field-hint field-error" data-for="loginEmail" style="display:none;">Enter a valid email address.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="loginPassword">Password</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-lock field-icon"></i>
+                            <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-visibility" data-target="loginPassword" aria-label="Show password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                        <p class="field-hint field-error" data-for="loginPassword" style="display:none;">Password is required.</p>
+                    </div>
+
+                    <div class="form-meta-row">
+                        <label class="checkbox-wrap">
+                            <input type="checkbox" name="remember">
+                            Keep me signed in
+                        </label>
+                        <a href="forgot-password.html" class="link-gold">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn-cta-gold btn-auth-submit">
+                        <span>Log In</span>
+                        <i class="fa-solid fa-arrow-right arrow-inline"></i>
+                    </button>
+                </form>
+
+                <div class="auth-divider">or continue with</div>
+
+                <div class="social-row">
+                    <button type="button" class="btn-social"><i class="fa-brands fa-google"></i> Google</button>
+                    <button type="button" class="btn-social"><i class="fa-brands fa-apple"></i> Apple</button>
+                </div>
+
+                <p class="auth-footer-note">Protected by 256-bit encryption &amp; blockchain verification.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-links-row">
+        <a href="index.html">Home</a>
+        <a href="#">Solutions</a>
+        <a href="login.html">Log In</a>
+        <a href="register.html">Create Account</a>
+        <a href="#">Privacy</a>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protect Your Assets — OWNCERT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/protect.css">
+
+    <link rel="icon" type="image/x-icon" href="img/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Ambient particle field -->
+    <div class="animated-bg" id="particleField"></div>
+
+    <!-- Header / Navigation -->
+    <header class="navbar" id="navbar">
+        <a href="index.html#home"><div class="logo-container">
+            <img style="height: 66px; width:100px;" src="img/logo.png">
+        </div></a>
+
+
+        <nav class="nav-links">
+            <a href="#">Solutions <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+            <a href="#">Use Cases <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+            <a href="#">How It Works</a>
+            <a href="#">Resources <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+            <a href="#">Company <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn-login">Log In</a>
+            <a href="#" class="btn-primary">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="protect-hero">
+        <span class="sub-tagline fade-in-up" style="--delay:0s">OWNERSHIP. AUTHENTICITY. TRUST.</span>
+        <h1 class="main-heading fade-in-up" style="--delay:0.15s">
+            Protect Your <span class="highlight-gold">Assets.</span>
+        </h1>
+        <p class="description fade-in-up" style="--delay:0.35s">
+            Submit any asset for permanent, tamper-proof certification on the blockchain — from artwork and patents to jewellery and business agreements.
+        </p>
+
+        <div class="feature-badges fade-in-up" style="--delay:0.55s">
+            <div class="badge">
+                <div class="badge-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div class="badge-text">Blockchain<br>Verified</div>
+            </div>
+            <div class="badge">
+                <div class="badge-icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="badge-text">Global<br>Verification</div>
+            </div>
+            <div class="badge">
+                <div class="badge-icon"><i class="fa-solid fa-lock"></i></div>
+                <div class="badge-text">Privacy<br>First</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process-section">
+        <h3>How certification works</h3>
+
+        <div class="process-step">
+            <div class="process-step-num">01</div>
+            <div class="process-step-body">
+                <h4>Select a category &amp; upload documentation</h4>
+                <p>Choose what you're protecting below, then provide photos, files, or records that prove the asset's details.</p>
+            </div>
+        </div>
+
+        <div class="process-step">
+            <div class="process-step-num">02</div>
+            <div class="process-step-body">
+                <h4>We verify &amp; timestamp</h4>
+                <p>Your submission is reviewed and a cryptographic hash is generated and permanently timestamped on-chain.</p>
+            </div>
+        </div>
+
+        <div class="process-step">
+            <div class="process-step-num">03</div>
+            <div class="process-step-body">
+                <h4>Receive your certificate</h4>
+                <p>A verifiable digital certificate is issued to your account — shareable, and provable anywhere, forever.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category picker -->
+    <section class="category-section">
+        <h3>What are you protecting?</h3>
+        <p>Select a category to get started</p>
+
+        <div class="category-grid">
+            <div class="category-pill" data-label="Artwork"><i class="fa-solid fa-palette"></i>Artwork</div>
+            <div class="category-pill" data-label="Patents"><i class="fa-solid fa-lightbulb"></i>Patents</div>
+            <div class="category-pill" data-label="Business Agreement"><i class="fa-solid fa-file-signature"></i>Business Agreement</div>
+            <div class="category-pill" data-label="Precious Metals"><i class="fa-solid fa-coins"></i>Precious Metals</div>
+            <div class="category-pill" data-label="Collectibles"><i class="fa-solid fa-chess-knight"></i>Collectibles</div>
+            <div class="category-pill" data-label="Architecture"><i class="fa-solid fa-drafting-compass"></i>Architecture</div>
+            <div class="category-pill" data-label="Jewellery"><i class="fa-solid fa-gem"></i>Jewellery</div>
+            <div class="category-pill" data-label="Intellectual Property"><i class="fa-solid fa-brain"></i>Intellectual Property</div>
+        </div>
+    </section>
+
+    <!-- Protection request form -->
+    <section class="protect-form-section">
+        <div class="protect-form-card">
+            <h3>Submit for certification</h3>
+            <p>Give us the details below — you can always add more documentation later.</p>
+
+            <span class="selected-category-tag" id="selectedCategoryTag" style="display:none;">
+                <i class="fa-solid fa-tag"></i> <span id="selectedCategoryLabel"></span>
+                <button type="button" id="clearCategory" aria-label="Clear category"><i class="fa-solid fa-xmark"></i></button>
+            </span>
+
+            <form id="protectForm" novalidate>
+                <input type="hidden" id="categoryValue" name="category">
+
+                <div class="form-group">
+                    <label class="form-label" for="assetTitle">Asset title</label>
+                    <div class="input-wrap">
+                        <i class="fa-solid fa-signature field-icon"></i>
+                        <input type="text" id="assetTitle" name="assetTitle" placeholder="e.g. Original oil painting, 1962" required>
+                    </div>
+                    <p class="field-hint field-error" data-for="assetTitle" style="display:none;">Enter a title for your asset.</p>
+                </div>
+
+                <div class="form-group contact-textarea">
+                    <label class="form-label" for="assetDescription">Description</label>
+                    <textarea id="assetDescription" name="description" placeholder="Describe the asset, its origin, and any relevant history..." required></textarea>
+                    <p class="field-hint field-error" data-for="assetDescription" style="display:none;">Enter a description.</p>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="fileInput">Supporting documentation</label>
+                    <div class="upload-zone" id="uploadZone">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <p><strong>Click to upload</strong> or drag and drop</p>
+                        <p style="margin-top:4px; font-size:12px;">Photos, deeds, receipts, appraisals — PDF, JPG, PNG</p>
+                        <input type="file" id="fileInput" multiple>
+                    </div>
+                    <div class="file-list" id="fileList"></div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="estValue">Estimated value (optional)</label>
+                    <div class="value-input-wrap">
+                        <span>$</span>
+                        <input type="number" id="estValue" name="estimatedValue" placeholder="0.00" min="0">
+                    </div>
+                </div>
+
+                <div class="form-meta-row terms-row">
+                    <label class="checkbox-wrap">
+                        <input type="checkbox" name="ownership" id="ownershipDeclare" required>
+                        I declare that I am the rightful owner of this asset and the information provided is accurate
+                    </label>
+                </div>
+
+                <div class="contact-submit-row">
+                    <button type="submit" class="btn-cta-gold">
+                        <span>Submit for Certification</span>
+                        <i class="fa-solid fa-arrow-right arrow-inline"></i>
+                    </button>
+                </div>
+            </form>
+
+            <div class="auth-success" id="protectSuccess">
+                <div class="auth-success-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h2 style="font-size:22px; margin-bottom:10px;">Submission received</h2>
+                <p class="auth-sub" style="margin-bottom:26px;">
+                    Our team is reviewing your asset now. You'll receive your certificate by email once verification and timestamping are complete.
+                </p>
+                <a href="contact.html" class="btn-cta-outline btn-auth-submit" style="text-decoration:none; display:inline-flex;">
+                    <span>Have a question? Contact us</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer-links-row">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Log In</a>
+        <a href="register.html">Create Account</a>
+        <a href="#">Privacy</a>
+    </div>
+
+    <footer class="sub-footer">
+        <div class="footer-container">
+            <p>Secure. Verifiable. Permanent.</p>
+        </div>
+    </footer>
+
+    <script src="js/protect.js"></script>
+</body>
+</html>

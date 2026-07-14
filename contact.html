@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — OWNCERT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/contact.css">
+
+    <link rel="icon" type="image/x-icon" href="img/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Ambient particle field -->
+    <div class="animated-bg" id="particleField"></div>
+
+    <!-- Header / Navigation -->
+    <header class="navbar" id="navbar">
+        <a href="#home"><div class="logo-container">
+            <img style="height: 66px; width:100px;" src="img/logo.png">
+        </div></a>
+
+
+        <nav class="nav-links">
+            <a href="#">Solutions <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+            <a href="#">Use Cases <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+            <a href="#">How It Works</a>
+            <a href="#">Resources <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+            <a href="#">Company <i class="fa-solid fa-chevron-down nav-arrow"></i></a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn-login">Log In</a>
+            <a href="#" class="btn-primary">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <span class="sub-tagline fade-in-up" style="--delay:0s">WE'RE HERE TO HELP</span>
+        <h1 class="main-heading fade-in-up" style="--delay:0.15s">
+            Let's talk <span class="highlight-gold">provenance.</span>
+        </h1>
+        <p class="description fade-in-up" style="--delay:0.35s">
+            Questions about certifying an asset, a partnership, or press enquiry — our team responds within one business day.
+        </p>
+    </section>
+
+    <!-- Contact Grid -->
+    <section class="contact-section">
+
+        <!-- Form -->
+        <div class="contact-form-card fade-in-up" style="--delay:0.45s">
+            <h3>Send a message</h3>
+            <p>Fill in the form below and a member of the OWNCERT team will get back to you shortly.</p>
+
+            <form id="contactForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="contactName">Full name</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-user field-icon"></i>
+                            <input type="text" id="contactName" name="name" placeholder="Jordan Blake" required>
+                        </div>
+                        <p class="field-hint field-error" data-for="contactName" style="display:none;">Enter your name.</p>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactEmail">Email address</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-envelope field-icon"></i>
+                            <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <p class="field-hint field-error" data-for="contactEmail" style="display:none;">Enter a valid email address.</p>
+                    </div>
+                </div>
+
+                <div class="form-group form-select">
+                    <label class="form-label" for="subject">What's this about?</label>
+                    <select id="subject" name="subject">
+                        <option value="general">General enquiry</option>
+                        <option value="certify">Certifying an asset</option>
+                        <option value="partnership">Partnership</option>
+                        <option value="press">Press</option>
+                        <option value="support">Account support</option>
+                    </select>
+                </div>
+
+                <div class="form-group contact-textarea">
+                    <label class="form-label" for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us a little about what you need..." required></textarea>
+                    <div class="char-count" id="charCount">0 / 600</div>
+                    <p class="field-hint field-error" data-for="message" style="display:none;">Enter a message.</p>
+                </div>
+
+                <div class="contact-submit-row">
+                    <button type="submit" class="btn-cta-gold">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-arrow-right arrow-inline"></i>
+                    </button>
+                    <div class="form-success-msg" id="formSuccess">
+                        <i class="fa-solid fa-circle-check"></i> Message sent — we'll be in touch soon.
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Info column -->
+        <div class="contact-info-col fade-in-up" style="--delay:0.6s">
+
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="info-card-body">
+                    <div class="info-label">Email</div>
+                    <div class="info-value">hello@owncert.com</div>
+                    <div class="info-sub">We reply within one business day</div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="info-card-body">
+                    <div class="info-label">Phone</div>
+                    <div class="info-value">+1 (555) 019-2044</div>
+                    <div class="info-sub">Mon–Fri, 9am–6pm</div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-comments"></i></div>
+                <div class="info-card-body">
+                    <div class="info-label">Live Chat</div>
+                    <div class="info-value">Chat with support</div>
+                    <div class="info-sub">Fastest way to reach us</div>
+                </div>
+            </div>
+
+            <!-- Verified HQ seal card -->
+            <div class="hq-seal-stage">
+                <div class="hq-seal-card">
+                    <div class="hq-seal-top">
+                        <span class="hq-seal-label">RECORD&nbsp;NO. 00019</span>
+                        <div class="hq-seal-ring"><i class="fa-solid fa-location-dot"></i></div>
+                    </div>
+                    <div class="hq-seal-title">OWNCERT Headquarters</div>
+                    <div class="hq-seal-meta">
+                        <span class="hq-seal-verified"><i class="fa-solid fa-circle-check"></i> Verified Location</span>
+                        <span>Est. 2021</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <h3>Common questions</h3>
+
+        <div class="faq-item">
+            <div class="faq-question">How long does certification take?<i class="fa-solid fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Most assets are certified and recorded on-chain within minutes of submission, once your documentation has been reviewed.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Which asset types can I certify?<i class="fa-solid fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Artwork, patents, business agreements, precious metals, collectibles, architecture, jewellery, and general intellectual property are all supported today.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Is my certificate publicly visible?<i class="fa-solid fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>You control visibility. Certificates can be kept private, shared with a specific verifier, or published for anyone to check.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Do you offer support for enterprises?<i class="fa-solid fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Yes — reach out through the form above and select "Partnership" so it reaches the right team.</p></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer-links-row">
+        <a href="index.html">Home</a>
+        <a href="#">Solutions</a>
+        <a href="login.html">Log In</a>
+        <a href="register.html">Create Account</a>
+        <a href="#">Privacy</a>
+    </div>
+
+    <footer class="sub-footer">
+        <div class="footer-container">
+            <p>Secure. Verifiable. Permanent.</p>
+        </div>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>

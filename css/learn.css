@@ -1,0 +1,362 @@
+/* ==========================================================================
+   LEARN HERO
+   ========================================================================== */
+.learn-hero {
+    position: relative;
+    z-index: 2;
+    padding: 170px 60px 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.learn-hero .sub-tagline { display: block; text-align: center; }
+.learn-hero .main-heading { font-size: 54px; margin-bottom: 20px; }
+.learn-hero .description { max-width: 640px; margin: 0 auto; }
+
+/* ==========================================================================
+   SCROLL REVEAL (shared)
+   ========================================================================== */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1);
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================================================
+   EXPLAINER STEPS ("how it works")
+   ========================================================================== */
+.explainer-section {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 60px 90px;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 50px;
+}
+
+.section-header .eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--gold-text);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.section-header h3 {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    margin-bottom: 14px;
+    letter-spacing: .3px;
+}
+
+.section-header p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.explainer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.explainer-card {
+    position: relative;
+    padding: 32px 28px;
+    border-radius: 14px;
+    background: rgba(255,255,255,.02);
+    border: 1px solid rgba(223,186,107,.14);
+}
+
+.explainer-card .step-index {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    color: var(--gold-text);
+    opacity: .7;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.explainer-card i {
+    font-size: 22px;
+    color: var(--gold-text);
+    margin-bottom: 16px;
+    display: block;
+}
+
+.explainer-card h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.explainer-card p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.65;
+}
+
+/* ==========================================================================
+   PILLAR CARDS ("why owncert")
+   ========================================================================== */
+.pillars-section {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 60px 90px;
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.pillar-card {
+    position: relative;
+    padding: 30px 24px;
+    border-radius: 14px;
+    text-align: center;
+    background: rgba(255,255,255,.02);
+    border: 1px solid rgba(223,186,107,.14);
+    overflow: hidden;
+    transition: transform .45s cubic-bezier(.22,1,.36,1), border-color .45s ease, box-shadow .45s ease;
+}
+
+.pillar-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--gold-gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .45s ease;
+}
+
+.pillar-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    border-color: rgba(223,186,107,.4);
+    box-shadow: 0 20px 50px rgba(212,175,55,.18);
+}
+
+.pillar-card:hover::before { transform: scaleX(1); }
+
+.pillar-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-text);
+    font-size: 20px;
+    background: radial-gradient(circle, rgba(223,186,107,.18), transparent 70%);
+    transition: transform .5s ease, box-shadow .45s ease;
+}
+
+.pillar-card:hover .pillar-icon {
+    transform: rotateY(360deg);
+    box-shadow: 0 0 25px rgba(212,175,55,.4);
+}
+
+.pillar-card h4 {
+    font-size: 15.5px;
+    margin-bottom: 10px;
+}
+
+.pillar-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   STATS / COUNTERS
+   ========================================================================== */
+.stats-section {
+    position: relative;
+    z-index: 2;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 60px 100px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    background: linear-gradient(155deg, rgba(255,255,255,.04), rgba(255,255,255,.012));
+    border: 1px solid rgba(223,186,107,.16);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.stat-item {
+    text-align: center;
+    padding: 14px 8px;
+    border-radius: 12px;
+    transition: transform .4s ease, background .4s ease, box-shadow .4s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    background: rgba(223,186,107,.05);
+    box-shadow: 0 15px 35px rgba(212,175,55,.14);
+}
+
+.stat-number {
+    font-family: var(--font-serif);
+    font-size: 40px;
+    font-weight: 700;
+    background: var(--gold-gradient);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    font-size: 12px;
+    letter-spacing: .8px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+/* ==========================================================================
+   USE CASES
+   ========================================================================== */
+.usecases-section {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 60px 100px;
+}
+
+.usecases-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.usecase-card {
+    padding: 24px 20px;
+    border-radius: 12px;
+    background: rgba(255,255,255,.02);
+    border: 1px solid rgba(223,186,107,.14);
+    transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+
+.usecase-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(223,186,107,.4);
+    box-shadow: 0 15px 35px rgba(212,175,55,.16);
+}
+
+.usecase-card i {
+    font-size: 18px;
+    color: var(--gold-text);
+    margin-bottom: 12px;
+    display: block;
+}
+
+.usecase-card h5 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.usecase-card p {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+/* ==========================================================================
+   CTA BANNER
+   ========================================================================== */
+.cta-banner {
+    position: relative;
+    z-index: 2;
+    max-width: 1100px;
+    margin: 0 auto 100px;
+    padding: 60px 60px;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient(155deg, rgba(223,186,107,.08), rgba(255,255,255,.015));
+    border: 1px solid rgba(223,186,107,.22);
+    overflow: hidden;
+    position: relative;
+}
+
+.cta-banner::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 220px;
+    background: radial-gradient(circle, rgba(223,186,107,.16), transparent 75%);
+    pointer-events: none;
+}
+
+.cta-banner h3 {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.cta-banner p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    max-width: 480px;
+    margin: 0 auto 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.cta-banner .cta-group {
+    justify-content: center;
+    margin-bottom: 0;
+    position: relative;
+    z-index: 2;
+}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .explainer-grid { grid-template-columns: 1fr; }
+    .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .usecases-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+    .learn-hero { padding: 140px 30px 40px; }
+    .learn-hero .main-heading { font-size: 38px; }
+    .explainer-section, .pillars-section, .stats-section, .usecases-section { padding-left: 24px; padding-right: 24px; }
+    .cta-banner { padding: 44px 26px; margin-left: 20px; margin-right: 20px; }
+    .cta-banner .cta-group { flex-direction: column; }
+}
